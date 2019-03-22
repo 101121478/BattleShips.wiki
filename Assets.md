@@ -3,12 +3,15 @@ List of Assets we might or might not need
 ## Images
 ### In-game Screen
 * 10x10 Grid
+* Lettering A-J
+* Numbering 1-10
 * Aircraft Carrier
 * Battleship
 * Cruiser
 * Submarine
 * Destroyer
 * Hit Marker
+* Miss Marker
 * Target Marker
 ### Main Menu
 * Logo
