@@ -14,7 +14,7 @@ List of Assets we might or might not need
 * Logo
 * Start Game Button
 * Exit Game Button
-##Sounds
+## Sounds
 ### In-game Screen
 * Missile shoot
 * Missile miss
