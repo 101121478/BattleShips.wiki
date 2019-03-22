@@ -15,4 +15,4 @@ the screen popes up after a game is finished and gives you stats for the game an
 has controls for text size and  colour of game elements. has a button to return to the main screen.
 
 
-![Battle ship flow](https://imgur.com/a/ikmOMAZ)
+![Battle ship flow](https://imgur.com/PMsgbS8)
