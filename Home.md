@@ -1,4 +1,4 @@
-Welcome to the BattleShips wiki!
+Welcome to the BattleShips game wiki!
 
 Team Members
 
