@@ -13,10 +13,19 @@ List of Assets we might or might not need
 * Hit Marker
 * Miss Marker
 * Target Marker
+### Victory/Lost Screen
+* Victory Text
+* Victory Background
+* Lost Text
+* Lost Background
+* Back to main menu button
 ### Main Menu
 * Logo
 * Start Game Button
+* Options Button
 * Exit Game Button
+### Options Menu
+* Back to main menu button
 ## Sounds
 ### In-game Screen
 * Missile shoot
@@ -24,7 +33,12 @@ List of Assets we might or might not need
 * Missile hit
 * Place ship sound
 * Pickup ship sound
-### Main Menu
+### Menu's (Main & Options)
 * Menu music
+* Button on hover sound
+* Button on click sound
+### Victory/Loss Screen
+* Victory Sound
+* Lost Sound
 * Button on hover sound
 * Button on click sound
