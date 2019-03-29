@@ -15,7 +15,7 @@ int CalculateArea(int width, int length)
 `
 * Variables and method parameters - Camel Casing\
 `
-int area = 0;
+int area = 0;\
 void CalculateArea(int width, int length)
 {
    area = width * length;
@@ -28,12 +28,12 @@ void CalculateArea(int width, int length)
 Do not abbreviate your variables or method names, use meaningful and descriptive variables.\
 **Don't**\
 `
-string nme = "Bill";
+string nme = "Bill";\
 string addr = "Downey Crescent";
 `\
 **Do**\
 `
-string name = "Bill";
+string name = "Bill";\
 string address = "Downey Crescent";
 `
 ***
