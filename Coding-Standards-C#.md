@@ -15,7 +15,9 @@ int CalculateArea(int width, int length)
 `
 * Variables and method parameters - Camel Casing\
 `
-int area = 0;\
+int area = 0; 
+`\
+`
 void CalculateArea(int width, int length)
 {
    area = width * length;
@@ -27,15 +29,11 @@ void CalculateArea(int width, int length)
 ### General Rules
 Do not abbreviate your variables or method names, use meaningful and descriptive variables.\
 **Don't**\
-`
-string nme = "Bill";\
-string addr = "Downey Crescent";
-`\
+`string nme = "Bill";`\
+`string addr = "Downey Crescent";`\
 **Do**\
-`
-string name = "Bill";\
-string address = "Downey Crescent";
-`
+`string name = "Bill";`\
+`string address = "Downey Crescent";`
 ***
 ## Glossary
 Pascal Casing - First character of all words are Upper Case and other characters are lower case.
