@@ -49,8 +49,8 @@ UtilityFunctions.vb
           functions - fully documented   
      key operations - fully documented  
  code commented out - none 
- 
-MODULE
+   
+MODULE Folder  
 AIHardPlayer.vb  
           functions - fully documented   
      key operations - fully documented  
