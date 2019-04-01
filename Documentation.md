@@ -30,7 +30,28 @@ GameResources.vb
      key operations - fully documented  
  code commented out - two lines in ShowMessage()   
 
+GameState.vb  
+          functions - partially documented   
+     key operations - fully documented  
+ code commented out - none  
 
+HighScoreController.vb  
+          functions - fully documented   
+     key operations - fully documented  
+ code commented out - none  
+
+MenuController.vb  
+          functions - fully documented   
+     key operations - partially documented  
+ code commented out - DrawMainMenu(), DrawGameMenu() and DrawSettings() 
+
+UtilityFunctions.vb  
+          functions - fully documented   
+     key operations - fully documented  
+ code commented out - none 
+ 
+
+   
   
   
 
