@@ -50,7 +50,39 @@ UtilityFunctions.vb
      key operations - fully documented  
  code commented out - none 
  
+MODULE
+AIHardPlayer.vb  
+          functions - fully documented   
+     key operations - fully documented  
+ code commented out - none  
 
+AIMediumPlayer.vb  
+          functions - fully documented   
+     key operations - fully documented  
+ code commented out - none  
+ 
+AIOption.vb  
+          functions - fully documented   
+     key operations - fully documented  
+ code commented out - none  
+ 
+AIPlayer.vb  
+          functions - fully documented   
+     key operations - fully documented  
+ code commented out - none  
+ 
+AttackResult.vb  
+          functions - fully documented   
+     key operations - fully documented  
+ code commented out - none  
+
+BattleShipsGame.vb  
+          functions - fully documented   
+     key operations - fully documented  
+ code commented out - none  
+
+   
+ 
    
   
   
