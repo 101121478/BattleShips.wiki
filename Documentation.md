@@ -81,6 +81,11 @@ BattleShipsGame.vb
      key operations - fully documented  
  code commented out - none  
 
+Direction.vb  
+    fully documented  
+
+ISeaGrid.vb  
+    fully documented
    
  
    
