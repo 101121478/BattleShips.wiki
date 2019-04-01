@@ -87,8 +87,36 @@ Direction.vb
 ISeaGrid.vb  
     fully documented
    
- 
-   
+Player.vb  
+          functions - partly documented   
+     key operations - mostly documented  
+ code commented out - none  
+
+ResultOfAttack.vb  
+   fully documented  
+
+SeaGrid.vb  
+           functions - fully documented   
+     key operations - fully documented  
+ code commented out - none  
+
+Ship.vb
+ functions - fully documented   
+     key operations - fully documented  
+ code commented out - none  
+
+ShipName.vb 
+Enum fully documented
+
+Tile.vb 
+ functions - fully documented   
+key operations - mostly documented  
+ code commented out - none  
+
+TileView.vb
+     Enum fully documented 
+
+
   
   
 
