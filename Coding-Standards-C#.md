@@ -40,7 +40,7 @@ Do not abbreviate your variables or method names, use meaningful and descriptive
 Please ensure to indent your code. Indent your appropriately with the tab delimiter [set to be the tab delimiter only no spaces](https://msdn.microsoft.com/en-us/library/999b219z(v=vs.71).aspx)\
 **Don't**\
 `public void Meme(magic) { return magic; }`\
-**Do**\
+**Do**
 <pre>
 public void Meme(magic)
 {
