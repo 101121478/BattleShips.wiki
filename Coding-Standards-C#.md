@@ -42,10 +42,10 @@ Please ensure to indent your code. Indent your appropriately with the tab delimi
 `public void Meme(magic) { return magic; }`\
 **Do**\
 <pre>
-`public void Meme(magic)`\
-`{`\
-`    return magic;`\
-`}`
+public void Meme(magic)
+{
+    return magic;
+}
 </pre>
 
 ***
