@@ -51,6 +51,10 @@ public void Meme(magic)
 ## .NET Visual Studio Plugin
 [ReSharper](https://www.jetbrains.com/resharper/)\
 It is free for uni students, enjoy!
+### Useful keyboard short-cuts
+`ctrl`+`alt`+`enter` - re-formats code\
+`ctrl`+`shift`+`alt`+`up/down/left/right arrow` - Moves selected code around the file.
+
 ***
 ## Glossary
 Pascal Casing - First character of all words are Upper Case and other characters are lower case.
