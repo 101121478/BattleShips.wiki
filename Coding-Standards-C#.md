@@ -34,6 +34,17 @@ Do not abbreviate your variables or method names, use meaningful and descriptive
 **Do**\
 `string name = "Bill";`\
 `string address = "Downey Crescent";`
+
+Indentation
+Please ensure to indent your code. Indent your appropriately with the tab delimiter [set to be the tab delimiter only no spaces](https://msdn.microsoft.com/en-us/library/999b219z(v=vs.71).aspx)
+**Don't**\
+`public void Meme(magic) { return magic; }`
+**Do**\
+`public void Meme(magic)`\
+`{`\
+`    return magic;`\
+`}`
+
 ***
 ## Glossary
 Pascal Casing - First character of all words are Upper Case and other characters are lower case.
