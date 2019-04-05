@@ -26,7 +26,8 @@ void CalculateArea(int width, int length)
 * Private variables - Camel Casing with _ at the front (for example, `private string _name = "";`)
 * Interfaces - PascalCasing with I at the front (for example, `IEntity`)
 
-### General Rules
+### General Rules\
+### Don't Abbreviate
 Do not abbreviate your variables or method names, use meaningful and descriptive variables.\
 **Don't**\
 `string nme = "Bill";`\
@@ -35,7 +36,7 @@ Do not abbreviate your variables or method names, use meaningful and descriptive
 `string name = "Bill";`\
 `string address = "Downey Crescent";`
 
-Indentation
+### Indentation \
 Please ensure to indent your code. Indent your appropriately with the tab delimiter [set to be the tab delimiter only no spaces](https://msdn.microsoft.com/en-us/library/999b219z(v=vs.71).aspx)
 **Don't**\
 `public void Meme(magic) { return magic; }`
