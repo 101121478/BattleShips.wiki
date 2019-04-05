@@ -41,10 +41,12 @@ Please ensure to indent your code. Indent your appropriately with the tab delimi
 **Don't**\
 `public void Meme(magic) { return magic; }`\
 **Do**\
+<pre>
 `public void Meme(magic)`\
 `{`\
 `    return magic;`\
 `}`
+</pre>
 
 ***
 ## Glossary
