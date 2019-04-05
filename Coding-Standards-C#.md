@@ -49,7 +49,8 @@ public void Meme(magic)
 </pre>
 ***
 ## .NET Visual Studio Plugin
-[ReSharper](https://www.jetbrains.com/resharper/)
+[ReSharper](https://www.jetbrains.com/resharper/)\
+It is free for uni students, enjoy!
 ***
 ## Glossary
 Pascal Casing - First character of all words are Upper Case and other characters are lower case.
